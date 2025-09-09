@@ -1,7 +1,7 @@
 [project]
 name = "neonfc-client"
 version = "0.1.0"
-description = "a client example to comunicate with neonfc-ssl"
+description = "a client library to communicate with neonfc-ssl"
 authors = [
     {name = "Joao Leal",email = "jpkleal@gmail.com"}
 ]

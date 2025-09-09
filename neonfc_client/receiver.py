@@ -14,8 +14,6 @@ class Receiver(threading.Thread):
 
         self.socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.socket.bind((self.address, self.port))
-        # Set socket timeout to allow graceful shutdown
-        self.socket.settimeout(1.0)
 
     def run(self):
         while self.running:
