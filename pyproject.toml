@@ -1,0 +1,21 @@
+[project]
+name = "neonfc-client"
+version = "0.1.0"
+description = "a client example to comunicate with neonfc-ssl"
+authors = [
+    {name = "Joao Leal",email = "jpkleal@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "protobuf (==3.20)"
+]
+
+
+[tool.poetry.scripts]
+client = 'neonfc_client.main:main'
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
