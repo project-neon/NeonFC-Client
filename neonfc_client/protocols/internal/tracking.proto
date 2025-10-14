@@ -28,6 +28,8 @@ message Robot {
   Colors color = 2;
   Vector pos = 3;
   Vector vel = 4;
+  optional int32 battery = 5;
+  optional int32 rssi = 6;
 }
 
 message Ball {
